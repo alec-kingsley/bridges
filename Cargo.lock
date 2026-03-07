@@ -15,6 +15,14 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "843867be96c8daad0d758b57df9392b6d8d271134fce549de6ce169ff98a92af"
 
 [[package]]
+name = "bridges"
+version = "0.1.0"
+dependencies = [
+ "ratatui",
+ "terminal-games-sdk",
+]
+
+[[package]]
 name = "castaway"
 version = "0.2.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -270,14 +278,6 @@ dependencies = [
  "time",
  "unicode-segmentation",
  "unicode-width",
-]
-
-[[package]]
-name = "rust-ratatui-template"
-version = "0.1.0"
-dependencies = [
- "ratatui",
- "terminal-games-sdk",
 ]
 
 [[package]]

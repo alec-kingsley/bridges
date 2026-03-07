@@ -1,21 +1,21 @@
 {
   "terminal_games_manifest_version": 1,
-  "shortname": "rust-ratatui-template",
+  "shortname": "bridges",
   "details": {
     "name": {
-      "en": "Rust Ratatui Template"
+      "en": "Bridges"
     },
     "description": {
-      "en": "Official minimal Rust template"
+      "en": "Bridges computer board game"
     },
     "details": {
-      "en": "This shows a minimally featured \u001b]8;;https://rust-lang.org\u001b\\Rust\u001b]8;;\u001b\\ and \u001b]8;;https://ratatui.rs\u001b\\Ratatui\u001b]8;;\u001b\\ template to start out writing a terminal game with. \u001b[38;2;255;0;0m\u001b[48;2;0;0;255m▄\u001b[0m"
+      "en": "Territory expansion game"
     },
     "screenshots": {
       "en": [
         {
-          "content": "\u001b[38;2;255;0;0m\u001b[48;2;0;0;255m▄\u001b[38;2;0;255;0m\u001b[48;2;255;105;180m▄\u001b[0m",
-          "caption": "Some pixel art"
+          "content": "\u001b[2m┌─────────┬─────────┬─────────┬─────────┐\u001b[0m\n\u001b[2m│\u001b[0m \u001b[40m       \u001b[49m \u001b[2m│\u001b[0m         \u001b[2m│\u001b[0m         \u001b[2m│\u001b[0m         \u001b[2m│\u001b[0m\n\u001b[2m│\u001b[0m \u001b[40m       \u001b[49m \u001b[2m│\u001b[0m         \u001b[2m│\u001b[0m         \u001b[2m│\u001b[0m         \u001b[2m│\u001b[0m\n\u001b[2m│\u001b[0m \u001b[40m       \u001b[49m \u001b[2m│\u001b[0m         \u001b[2m│\u001b[0m         \u001b[2m│\u001b[0m         \u001b[2m│\u001b[0m\n\u001b[2m│\u001b[0m \u001b[40m       \u001b[49m \u001b[2m│\u001b[0m         \u001b[2m│\u001b[0m         \u001b[2m│\u001b[0m         \u001b[2m│\u001b[0m\n\u001b[2m├─────────┼─────────┼─────────┼─────────┤\u001b[0m\n\u001b[2m│\u001b[0m         \u001b[2m│\u001b[0m         \u001b[2m│\u001b[0m         \u001b[2m│\u001b[0m         \u001b[2m│\u001b[0m\n\u001b[2m│\u001b[0m         \u001b[2m│\u001b[0m  \u001b[44m     \u001b[49m  \u001b[2m│\u001b[0m  \u001b[41m     \u001b[49m  \u001b[2m│\u001b[0m         \u001b[2m│\u001b[0m\n\u001b[2m│\u001b[0m         \u001b[2m│\u001b[0m  \u001b[44m     \u001b[49m  \u001b[2m│\u001b[0m  \u001b[41m     \u001b[49m  \u001b[2m│\u001b[0m         \u001b[2m│\u001b[0m\n\u001b[2m│\u001b[0m         \u001b[2m│\u001b[0m         \u001b[2m│\u001b[0m         \u001b[2m│\u001b[0m         \u001b[2m│\u001b[0m\n\u001b[2m├─────────┼─────────┼─────────┼─────────┤\u001b[0m\n\u001b[2m│\u001b[0m         \u001b[2m│\u001b[0m         \u001b[2m│\u001b[0m         \u001b[2m│\u001b[0m         \u001b[2m│\u001b[0m\n\u001b[2m│\u001b[0m         \u001b[2m│\u001b[0m  \u001b[44m     \u001b[49m  \u001b[2m│\u001b[0m  \u001b[41m     \u001b[49m  \u001b[2m│\u001b[0m         \u001b[2m│\u001b[0m\n\u001b[2m│\u001b[0m         \u001b[2m│\u001b[0m  \u001b[44m     \u001b[49m  \u001b[2m│\u001b[0m  \u001b[41m     \u001b[49m  \u001b[2m│\u001b[0m         \u001b[2m│\u001b[0m\n\u001b[2m│\u001b[0m         \u001b[2m│\u001b[0m         \u001b[2m│\u001b[0m         \u001b[2m│\u001b[0m         \u001b[2m│\u001b[0m\n\u001b[2m├─────────┼─────────┼─────────┼─────────┤\u001b[0m\n\u001b[2m│\u001b[0m         \u001b[2m│\u001b[0m         \u001b[2m│\u001b[0m         \u001b[2m│\u001b[0m         \u001b[2m│\u001b[0m\n\u001b[2m│\u001b[0m         \u001b[2m│\u001b[0m         \u001b[2m│\u001b[0m         \u001b[2m│\u001b[0m         \u001b[2m│\u001b[0m\n\u001b[2m│\u001b[0m         \u001b[2m│\u001b[0m         \u001b[2m│\u001b[0m         \u001b[2m│\u001b[0m         \u001b[2m│\u001b[0m\n\u001b[2m│\u001b[0m         \u001b[2m│\u001b[0m         \u001b[2m│\u001b[0m         \u001b[2m│\u001b[0m         \u001b[2m│\u001b[0m\n\u001b[2m└─────────┴─────────┴─────────┴─────────┘\u001b[0m\n\n\n\n",
+          "caption": "Logo"
         }
       ]
     }
